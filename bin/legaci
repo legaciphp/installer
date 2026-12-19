@@ -1,0 +1,15 @@
+#!/usr/bin/env php
+<?php
+
+// Installed globally, Composer's autoloader sits a few folders up; run from
+// a checkout, it's in vendor/.
+foreach ([__DIR__.'/../../../autoload.php', __DIR__.'/../vendor/autoload.php'] as $autoload) {
+    if (is_file($autoload)) {
+        require $autoload;
+        break;
+    }
+}
+
+$app = new Symfony\Component\Console\Application('Legaci Installer', '0.1.0');
+$app->add(new Legaci\Installer\NewCommand());
+$app->run();

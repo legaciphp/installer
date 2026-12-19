@@ -1,0 +1,21 @@
+{
+    "name": "legaci/installer",
+    "description": "Create Legaci apps with `legaci new`.",
+    "keywords": ["legaci", "installer", "framework", "api"],
+    "homepage": "https://github.com/legaciphp/installer",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "symfony/console": "^7.2",
+        "symfony/process": "^7.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Legaci\\Installer\\": "src/"
+        }
+    },
+    "bin": ["bin/legaci"],
+    "config": {
+        "sort-packages": true
+    }
+}
