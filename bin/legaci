@@ -10,6 +10,6 @@ foreach ([__DIR__.'/../../../autoload.php', __DIR__.'/../vendor/autoload.php'] a
     }
 }
 
-$app = new Symfony\Component\Console\Application('Legaci Installer', '0.11.0');
+$app = new Symfony\Component\Console\Application('Legaci Installer', '0.12.0');
 $app->add(new Legaci\Installer\NewCommand());
 $app->run();
